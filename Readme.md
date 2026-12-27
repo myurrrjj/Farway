@@ -8,7 +8,7 @@ Farway combines longitudinal vehicle physics, LightGBM residual energy modeling,
 
 | Planner | Chargers | Insights | Garage |
 | :---: | :---: | :---: | :---: |
-|  |  |  |  |
+| <img src="assets/screenshots/1.png" width="210" alt="Planner"> | <img src="assets/screenshots/2.png" width="210" alt="Chargers"> | <img src="assets/screenshots/3.png" width="210" alt="Insights"> | <img src="assets/screenshots/4.png" width="210" alt="Garage"> |
 
 ## Modeling, ML & Optimization Highlights
 
