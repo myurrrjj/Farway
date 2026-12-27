@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="VoltRouteTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">@color/vr_accent</item>
+        <item name="android:windowBackground">@color/vr_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+    <color name="vr_bg">#F3F6F2</color>
+    <color name="vr_accent">#135C45</color>
+    <color name="vr_icon">#135C45</color>
+</resources>
